@@ -1,0 +1,16 @@
+{
+  "name": "common-datasets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Common, non-sensitive reference datasets that apps import into their own database on first use.",
+  "type": "module",
+  "scripts": {
+    "reference": "node scripts/build-reference.mjs",
+    "check": "node scripts/build-reference.mjs --check",
+    "update": "node scripts/update-from-packages.mjs && node scripts/build-reference.mjs"
+  },
+  "devDependencies": {
+    "@mdi/font": "7.4.47",
+    "moment-timezone": "0.5.48"
+  }
+}

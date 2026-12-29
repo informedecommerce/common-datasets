@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "name": "timezones",
+      "collection": "dataset_timezones",
+      "file": "data/timezones.json",
+      "key": null,
+      "rows": 107,
+      "bytes": 21428,
+      "sha256": "8fd5a26ff6e0848bf0759a435b5ab5f1cbe06e0bac625cfa1f7797c0087550c1",
+      "description": "Time zone list for pickers: display text, UTC offset, and the IANA zone names each entry covers.",
+      "source": "https://github.com/dmfilipenko/timezones.json",
+      "license": "MIT"
+    },
+    {
+      "name": "us-states",
+      "collection": "dataset_us_states",
+      "file": "data/us-states.json",
+      "key": "abbreviation",
+      "rows": 59,
+      "bytes": 2510,
+      "sha256": "a017c106af8cb9af1a4e2c1710556e9244860a1150e2225f0fecec344e2463ac",
+      "description": "United States states, the District of Columbia and territories: postal abbreviation and name.",
+      "source": "Public facts (USPS abbreviations).",
+      "license": "Public domain"
+    },
+    {
+      "name": "mdi-icons",
+      "collection": "dataset_mdi_icons",
+      "file": "data/mdi-icons.json",
+      "key": "class",
+      "rows": 7462,
+      "bytes": 435597,
+      "sha256": "8b87c70ffa49fa94c8aa35f0dc9cb18992def9c2118181f3238d17ca4fcb76ab",
+      "description": "Every Material Design Icons name with its CSS class, for icon pickers. Built from @mdi/font.",
+      "source": "https://github.com/Templarian/MaterialDesign-Webfont (@mdi/font 7.4.47)",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "emojis",
+      "collection": "dataset_emojis",
+      "file": "data/emojis.json",
+      "key": null,
+      "rows": 515,
+      "bytes": 31595,
+      "sha256": "4774a52fec3213c6c6d657d18b440be04405bd6d3bd472bced1af95666b260a6",
+      "description": "A curated emoji list for pickers: the emoji (e), search words (n) and category (c). Categories are in order of first appearance.",
+      "source": "Curated in this repository. Emoji characters are Unicode.",
+      "license": "See NOTICE.md"
+    },
+    {
+      "name": "mime-types",
+      "collection": "dataset_mime_types",
+      "file": "data/mime-types.json",
+      "key": "ext",
+      "rows": 568,
+      "bytes": 25749,
+      "sha256": "0d786d9668932206c66a2ab7d5057b096bd3b5558de16ccc1a8901c14d93ec88",
+      "description": "File extension to MIME type, extensions in lower case, plus the Google Workspace document types.",
+      "source": "See NOTICE.md",
+      "license": "See NOTICE.md"
+    },
+    {
+      "name": "tz-zones",
+      "collection": "dataset_tz_zones",
+      "file": "data/tz-zones.json",
+      "key": "name",
+      "rows": 597,
+      "bytes": 751528,
+      "sha256": "51de2f48bc925364cde1b61bf9caf32e57a07ccaa2897175d3ef5532631f1d1d",
+      "description": "IANA time zone rules in moment-timezone packed form, one row per zone or link, so an app can load only the zones it needs. tz database 2025b.",
+      "source": "https://www.iana.org/time-zones via moment-timezone 0.5.48 (data/packed/latest.json)",
+      "license": "tz database: public domain. Packed form: MIT (moment-timezone)."
+    },
+    {
+      "name": "tz-countries",
+      "collection": "dataset_tz_countries",
+      "file": "data/tz-countries.json",
+      "key": "code",
+      "rows": 247,
+      "bytes": 15838,
+      "sha256": "4aedc4ba151b22325b634312dc211a056135c0c8d541a76211badeb283af7d76",
+      "description": "ISO 3166 country code to the IANA time zones used in that country. tz database 2025b.",
+      "source": "https://www.iana.org/time-zones via moment-timezone 0.5.48 (data/packed/latest.json)",
+      "license": "tz database: public domain."
+    }
+  ]
+}
