@@ -53,7 +53,7 @@ const DATASETS = [
     key: null,
     description: 'A curated emoji list for pickers: the emoji (e), search words (n) and category (c). Categories are in order of first appearance.',
     source: 'Curated in this repository. Emoji characters are Unicode.',
-    license: 'See NOTICE.md',
+    license: 'GPL-3.0-only',
   },
   {
     name: 'mime-types',

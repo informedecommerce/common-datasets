@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Common, non-sensitive reference datasets that apps import into their own database on first use.",
+  "license": "GPL-3.0-only",
   "type": "module",
   "scripts": {
     "reference": "node scripts/build-reference.mjs",

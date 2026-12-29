@@ -35,7 +35,14 @@ through it.
 | `tz-countries` | `dataset_tz_countries` | `data/tz-countries.json` | 247 |
 
 Every file is a JSON array of rows, one row per line, in the order an app should show
-them. Sources and licenses are in [`NOTICE.md`](NOTICE.md).
+them.
+
+## License
+
+Work made for this repository (the curated emoji list, the scripts and the reference
+file) is under the GNU General Public License, version 3: see [`LICENSE`](LICENSE). A
+dataset taken from another source keeps that source's license. Each one is listed in
+[`NOTICE.md`](NOTICE.md).
 
 ## How an app uses it
 

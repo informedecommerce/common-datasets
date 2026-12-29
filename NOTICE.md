@@ -1,14 +1,18 @@
 # Sources and licenses
 
-Each dataset keeps the license of its source. Nothing here is personal, client or
-confidential data.
+Work made for this repository (the curated emoji list, the scripts and the reference
+file `datasets.json`) is licensed under the GNU General Public License, version 3
+(`GPL-3.0-only`). The full text is in [`LICENSE`](LICENSE).
+
+A dataset taken from another source keeps the license of that source, as listed below.
+Nothing here is personal, client or confidential data.
 
 | Dataset | Source | License |
 |---|---|---|
 | `timezones` | The `timezones.json` list by Dmitry Filipenko, <https://github.com/dmfilipenko/timezones.json> | MIT |
 | `us-states` | Public facts: United States Postal Service abbreviations | Public domain |
 | `mdi-icons` | Icon names taken from `@mdi/font` 7.4.47 (Material Design Icons, Pictogrammers), <https://github.com/Templarian/MaterialDesign-Webfont> | Apache-2.0 |
-| `emojis` | The list, search words and categories were curated for this repository. The emoji characters are Unicode. | No license chosen yet for the curated list |
+| `emojis` | The list, search words and categories were curated for this repository. The emoji characters are Unicode. | GPL-3.0-only for the curated list, search words and categories |
 | `mime-types` | A long-used extension list, extended here with the Google Workspace document types. Its origin was not recorded when it was first copied into an app. | The type names are public facts (IANA registry and vendor documentation) |
 | `tz-zones`, `tz-countries` | The IANA time zone database 2025b, <https://www.iana.org/time-zones>, in the packed form published by moment-timezone 0.5.48, <https://github.com/moment/moment-timezone> | tz database: public domain. Packed form: MIT |
 
